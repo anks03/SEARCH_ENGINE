@@ -1,0 +1,76 @@
+science - the study of the natural world through observation and experiments
+physics - the study of matter energy and their interactions
+chemistry - the study of substances and chemical reactions
+biology - the study of living organisms
+atom - the smallest unit of matter
+molecule - a group of atoms bonded together
+element - a pure substance made of one type of atom
+compound - a substance formed by two or more elements
+force - a push or pull acting on an object
+energy - the ability to do work
+work - force applied over a distance
+power - the rate of doing work
+gravity - the force that attracts objects towards earth
+friction - resistance between two surfaces in contact
+velocity - speed in a given direction
+acceleration - rate of change of velocity
+mass - amount of matter in an object
+weight - force of gravity acting on an object
+density - mass per unit volume
+volume - space occupied by an object
+temperature - measure of hotness or coldness
+heat - transfer of thermal energy
+conduction - heat transfer through direct contact
+convection - heat transfer through fluid movement
+radiation - heat transfer through waves
+light - a form of energy that enables vision
+reflection - bouncing of light from a surface
+refraction - bending of light in different mediums
+lens - a transparent object that refracts light
+sound - a form of energy that travels as waves
+frequency - number of waves per second
+wavelength - distance between two wave peaks
+amplitude - height of a wave
+electricity - flow of electric charge
+current - rate of flow of electric charge
+voltage - electric potential difference
+resistance - opposition to flow of current
+magnetism - force exerted by magnets
+magnetic field - region around a magnet where force acts
+electromagnet - magnet created using electric current
+cell - basic unit of life
+tissue - group of similar cells
+organ - structure made of tissues performing functions
+organ system - group of organs working together
+photosynthesis - process by which plants make food using sunlight
+respiration - process of releasing energy from food
+digestion - breakdown of food into simpler substances
+circulation - movement of blood in the body
+ecosystem - interaction of living organisms and environment
+food chain - sequence of organisms eating each other
+food web - interconnected food chains
+biodiversity - variety of living organisms
+acid - substance that releases hydrogen ions
+base - substance that releases hydroxide ions
+ph scale - scale used to measure acidity or basicity
+neutralization - reaction between acid and base
+chemical reaction - process where substances change into new substances
+reactant - substance that takes part in a reaction
+product - substance formed in a reaction
+catalyst - substance that speeds up a reaction
+periodic table - arrangement of elements
+atomic number - number of protons in an atom
+valency - combining capacity of an element
+renewable energy - energy from natural sources that replenish
+non renewable energy - energy from limited resources
+solar energy - energy from the sun
+wind energy - energy from moving air
+space - vast area beyond earth
+planet - celestial body orbiting a star
+earth - third planet from the sun
+moon - natural satellite of earth
+sun - star at the center of solar system
+gravity force - attraction between objects with mass
+inertia - resistance to change in motion
+momentum - product of mass and velocity
+pressure - force applied per unit area
